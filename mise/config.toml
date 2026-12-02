@@ -1,4 +1,5 @@
 [tools]
+marp-cli = "latest"
 node = "24"
 npm = "latest"
 python = "3"
