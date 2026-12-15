@@ -26,3 +26,10 @@ alias lla='ls -laF'
 alias llh='ls -lhF'
 alias llah='ls -lahF'
 
+# WSL environment
+if grep -qi microsoft /proc/sys/kernel/osrelease 2>/dev/null; then
+    clip() {
+        iconv -f UTF-8 -t UTF-16LE | clip.exe
+    }
+fi
+
